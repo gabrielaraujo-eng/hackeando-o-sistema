@@ -59,16 +59,6 @@ Baixe ou extraia o projeto. Abra `index.html` diretamente em um navegador modern
 
 O progresso fica no `localStorage` deste navegador e dispositivo. Limpar os dados do site ou usar a opção **Reiniciar jogo** apaga esse progresso.
 
-## Publicar no GitHub Pages
-
-1. Use o repositório existente `gabrielaraujo-eng/hackeando-o-sistema`.
-2. No GitHub, abra **Settings → Pages**.
-3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Escolha a branch `main` e a pasta `/ (root)`, então salve.
-5. Aguarde o GitHub concluir a publicação. A URL esperada é `https://gabrielaraujo-eng.github.io/hackeando-o-sistema/`.
-
-O projeto usa apenas caminhos relativos para os arquivos de jogo, compatíveis com a raiz do GitHub Pages e com abertura local. Não exige configuração de build. Esta alteração não ativa Pages nem publica o jogo.
-
 ## Privacidade e segurança
 
 O terminal só interpreta comandos predefinidos e imprime respostas narrativas. Dados de campanha e preferências são armazenados no dispositivo. Não existe conta, backend, coleta de credenciais ou comunicação com sistemas externos.
