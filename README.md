@@ -2,11 +2,11 @@
 
 Jogo de investigação digital fictícia feito com HTML5, CSS3 e JavaScript puro. A campanha combina terminal simulado, códigos, pistas, lógica, memória e decodificação em dez operações encadeadas.
 
-![Linguagem principal](https://img.shields.io/github/languages/top/Nagato09-dev/hackeando-o-sistema) ![Linguagens](https://img.shields.io/github/languages/count/Nagato09-dev/hackeando-o-sistema) ![Tamanho do código](https://img.shields.io/github/languages/code-size/Nagato09-dev/hackeando-o-sistema)
+![Linguagem principal](https://img.shields.io/github/languages/top/gabrielaraujo-eng/hackeando-o-sistema) ![Linguagens](https://img.shields.io/github/languages/count/gabrielaraujo-eng/hackeando-o-sistema) ![Tamanho do código](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/hackeando-o-sistema)
 
-[![Banner do jogo Hackeando o Sistema, com o título em verde e uma janela de terminal](assets/banner-hackeando-o-sistema-terminal.webp)](https://nagato09-dev.github.io/hackeando-o-sistema/)
+[![Banner do jogo Hackeando o Sistema, com o título em verde e uma janela de terminal](assets/banner-hackeando-o-sistema-terminal.webp)](https://gabrielaraujo-eng.github.io/hackeando-o-sistema/)
 
-**[▶ Jogar agora](https://nagato09-dev.github.io/hackeando-o-sistema/)** · **[Ver o código no GitHub](https://github.com/Nagato09-dev/hackeando-o-sistema)**
+**[▶ Jogar agora](https://gabrielaraujo-eng.github.io/hackeando-o-sistema/)** · **[Ver o código no GitHub](https://github.com/gabrielaraujo-eng/hackeando-o-sistema)**
 
 ## Objetivo
 
@@ -61,11 +61,11 @@ O progresso fica no `localStorage` deste navegador e dispositivo. Limpar os dado
 
 ## Publicar no GitHub Pages
 
-1. Use o repositório existente `Nagato09-dev/hackeando-o-sistema`.
+1. Use o repositório existente `gabrielaraujo-eng/hackeando-o-sistema`.
 2. No GitHub, abra **Settings → Pages**.
 3. Em **Build and deployment**, selecione **Deploy from a branch**.
 4. Escolha a branch `main` e a pasta `/ (root)`, então salve.
-5. Aguarde o GitHub concluir a publicação. A URL esperada é `https://Nagato09-dev.github.io/hackeando-o-sistema/`.
+5. Aguarde o GitHub concluir a publicação. A URL esperada é `https://gabrielaraujo-eng.github.io/hackeando-o-sistema/`.
 
 O projeto usa apenas caminhos relativos para os arquivos de jogo, compatíveis com a raiz do GitHub Pages e com abertura local. Não exige configuração de build. Esta alteração não ativa Pages nem publica o jogo.
 
